@@ -1,6 +1,7 @@
 # Roadmap
-1. Unit tests
-2. Specialisation of houses. (Homes, fabrics, bussineses)
-3. Port
-4. Airport
-5. 
+- Unit tests
+- Create rivers GameObjects, each Water obj receives a reference to their river
+- Specialisation of houses. (Homes, fabrics, businesses)
+- Port
+- Airport
+ 
