@@ -1,6 +1,6 @@
 # Roadmap
 - Unit tests
-- Create rivers GameObjects, each Water obj receives a reference to their river
+- Create parent GameObjects for cities, rivers
 - Specialisation of houses. (Homes, fabrics, businesses)
 - Port
 - Airport
