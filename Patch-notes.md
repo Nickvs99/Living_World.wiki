@@ -1,4 +1,10 @@
 # Patch notes
+### Unit test 9 Nov 2019
+All functions have descriptions.  
+Seed will show at the start for debugging.  
+Warning and error messages will appear when something goes unexpected.  
+Duplicate children and scripts will show.  
+
 ### Car navigation 28 Sep 2019
 Refactored tile system. Now for each tile an empty GameObject is created. This empty objects stores all the information. The visual GameObjects then become its childs.  
 Asphalt tiles got a texture based on their surrounding asphalt objects.  
