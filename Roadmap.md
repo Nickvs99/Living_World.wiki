@@ -1,7 +1,6 @@
 # Roadmap
-- Unit tests
-- Create parent GameObjects for cities, rivers
-- Specialisation of houses. (Homes, fabrics, businesses)
-- Port
-- Airport
+- create a continuous world. Previously the world would be divided in n by m tiles.
+  - Terrain
+  - River
+  - Villages
  
